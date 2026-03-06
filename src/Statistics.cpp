@@ -40,7 +40,7 @@ int Statistics::getMostActiveMonth(const std::vector<Loan>& loans) const {
     }
     return best_month;
 }
-
+// this never workd
 //            and never reset; each new period inherits the previous period's count
 std::map<std::string, int> Statistics::generateTrend(
     const std::vector<Loan>& loans) const
